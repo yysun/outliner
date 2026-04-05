@@ -151,12 +151,5 @@ import 'outliner/styles.css'
 ## Testing
 
 ```bash
-npm test
-```
-
-For Playwright e2e runs, install the matching browser bundle after Playwright version bumps or a fresh install:
-
-```bash
-npm run test:e2e:setup
-npm run test:e2e
+npm run test --workspace=outliner
 ```
